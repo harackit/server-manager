@@ -1,8 +1,4 @@
-__pycache__
-test.py
-.*
-!.gitignore
-resources.qrc
-resources_rc.py
-*.spec
-*.bin
+*
+.gitignore
+!icon.png
+!main.py

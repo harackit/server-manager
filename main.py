@@ -169,7 +169,7 @@ class MainWindow(QMainWindow):
             try:
                 subprocess.run(['systemctl', 'stop', 'sshd'])
             except subprocess.CalledProcessError as e:
-                self.mariadb_status_label.setText(e.stderr.decode('utf-8'))
+                self.sshd_status_label.setText(e.stderr.decode('utf-8'))
             else:
                 self.sshd_status_label.setText('stopped')
                 self.sshd_status_label.setStyleSheet('color: red;')
